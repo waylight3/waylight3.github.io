@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://waylight3.github.io/img/profile.jpg">
     <style>
         body {
-            max-width: 76ch;
+            max-width: 1040px;
             margin: 0 auto;
             padding: 2rem 1rem;
             color: #1f2428;
@@ -118,8 +118,15 @@
             font-size: 1.17em;
         }
 
-        address {
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.25rem;
             font-style: normal;
+        }
+
+        .contact-links a {
+            white-space: nowrap;
         }
     </style>
     <script type="application/ld+json">
@@ -183,13 +190,13 @@
 
         <section id="contact" aria-labelledby="contact-heading">
             <h2 id="contact-heading">Contact</h2>
-            <address>
-                <a href="mailto:waylight3@snu.ac.kr">waylight3@snu.ac.kr</a><br>
-                <a href="https://github.com/waylight3" target="_blank" rel="noopener noreferrer">GitHub</a><br>
-                <a href="https://www.linkedin.com/in/dohyeon-lee-013a15362" target="_blank" rel="noopener noreferrer">LinkedIn</a><br>
-                <a href="https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a><br>
-                <a href="https://aclanthology.org/people/dohyeon-lee/" target="_blank" rel="noopener noreferrer">ACL Anthology</a><br>
-                <a href="https://www.semanticscholar.org/author/Dohyeon-Lee/2135607329" target="_blank" rel="noopener noreferrer">Semantic Scholar</a><br>
+            <address class="contact-links">
+                <a href="mailto:waylight3@snu.ac.kr">waylight3@snu.ac.kr</a>
+                <a href="https://github.com/waylight3" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/dohyeon-lee-013a15362" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                <a href="https://aclanthology.org/people/dohyeon-lee/" target="_blank" rel="noopener noreferrer">ACL Anthology</a>
+                <a href="https://www.semanticscholar.org/author/Dohyeon-Lee/2135607329" target="_blank" rel="noopener noreferrer">Semantic Scholar</a>
                 <a href="https://orcid.org/0000-0002-3729-305X" target="_blank" rel="noopener noreferrer">ORCID</a>
             </address>
         </section>
