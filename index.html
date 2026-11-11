@@ -29,7 +29,8 @@
 
         h1,
         h2,
-        h3 {
+        h3,
+        h4 {
             line-height: 1.25;
         }
 
@@ -60,9 +61,14 @@
             margin: 1rem 0;
         }
 
+        .view-switcher {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 1rem;
+        }
+
         .button-link {
             display: inline-block;
-            margin: 1rem 0;
             padding: 0.65rem 0.9rem;
             border: 1px solid #1f2428;
             border-radius: 4px;
@@ -75,8 +81,12 @@
             color: #57606a;
         }
 
-        .inline-list {
-            padding-left: 1.2rem;
+        .publication-count {
+            margin-left: 0.5rem;
+            color: #57606a;
+            font-size: 1rem;
+            font-weight: normal;
+            white-space: nowrap;
         }
 
         .publication-links {
@@ -97,6 +107,15 @@
 
         #publications .publication-links {
             margin-top: 0.25rem;
+        }
+
+        .background-group + .background-group {
+            margin-top: 2rem;
+        }
+
+        .background-group h4 {
+            margin: 1em 0;
+            font-size: 1.17em;
         }
 
         address {
@@ -154,54 +173,97 @@
 </head>
 <body>
     <header>
+        <div class="view-switcher">
+            <a class="button-link" href="./profile.html">View Designed Profile</a>
+        </div>
         <img src="img/profile.jpg" alt="Dohyeon Lee" class="profile-photo" width="160" height="160">
         <h1>Dohyeon Lee</h1>
         <p>Postdoctoral researcher at KAIST (Korea Advanced Institute of Science and Technology) since March 2026.</p>
-        <p>I received my Ph.D. in Computer Science and Engineering from Seoul National University in 2026, advised by <a href="https://seungwonh.github.io/" target="_blank" rel="noopener noreferrer">Prof. Seung-won Hwang</a>.</p>
-        <p>My research focuses on information retrieval, retrieval-augmented generation, LLM-based agents, and agentic memory.</p>
-        <p><a class="button-link" href="./profile.html">View Designed Profile</a></p>
-        <nav aria-label="Profile sections">
-            <ul class="inline-list">
-                <li><a href="#research">Research Areas</a></li>
-                <li><a href="#publications">Publications</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#awards">Awards and Scholarships</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        <p>My research interests include information retrieval, retrieval-augmented generation, LLM-based agents, and agentic memory.</p>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <address>
+                <a href="mailto:waylight3@snu.ac.kr">waylight3@snu.ac.kr</a><br>
+                <a href="https://github.com/waylight3" target="_blank" rel="noopener noreferrer">GitHub</a><br>
+                <a href="https://www.linkedin.com/in/dohyeon-lee-013a15362" target="_blank" rel="noopener noreferrer">LinkedIn</a><br>
+                <a href="https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a><br>
+                <a href="https://aclanthology.org/people/dohyeon-lee/" target="_blank" rel="noopener noreferrer">ACL Anthology</a><br>
+                <a href="https://www.semanticscholar.org/author/Dohyeon-Lee/2135607329" target="_blank" rel="noopener noreferrer">Semantic Scholar</a><br>
+                <a href="https://orcid.org/0000-0002-3729-305X" target="_blank" rel="noopener noreferrer">ORCID</a>
+            </address>
+        </section>
     </header>
 
     <main>
-        <section id="research" aria-labelledby="research-heading">
-            <h2 id="research-heading">Research Areas</h2>
+        <section id="education-experience" aria-labelledby="education-experience-heading">
+            <h2 id="education-experience-heading">Education &amp; Experience</h2>
+            <section class="background-group" id="experience" aria-labelledby="experience-heading">
+                <h3 id="experience-heading">Experience</h3>
+                <article>
+                    <h4>KAIST - Postdoctoral Researcher</h4>
+                    <p class="metadata"><time datetime="2026-03">March 2026</time> - present.</p>
+                </article>
 
-            <article>
-                <h3>Research Statement</h3>
-                <p>My research focuses on information retrieval, retrieval-augmented generation, LLM-based agents, and agentic memory. I am particularly interested in building robust information-seeking agents that can adapt to unseen domains through feedback-driven alignment and long-term experience accumulation.</p>
-                <p>My work studies how retrieval systems can use corpus-level statistics, retrieval evidence, complementary sparse-dense signals, retrieval-state feedback, and memory mechanisms to improve data generation, query refinement, hybrid retrieval, reasoning-time decision making, and long-horizon agent behavior.</p>
-                <p>I also study how memories should be generated from past trajectories, retrieved for future tasks, updated as new evidence arrives, and managed efficiently under practical inference constraints. My broader goal is to develop self-improving retrieval agents that remain reliable, efficient, and grounded in external evidence while accumulating useful experience over time.</p>
-                <p class="metadata">Keywords: Information Retrieval, Retrieval-Augmented Generation, LLM Agents, Agentic Retrieval, Agentic Memory, Long-term Memory, Domain Adaptation, Zero-shot Retrieval, Dense and Sparse Retrieval, Hybrid Retrieval, Query Refinement, Test-time Reasoning, Memory-augmented Agents.</p>
-            </article>
+                <article>
+                    <h4>NAVER Corp. - Research Intern</h4>
+                    <p class="metadata"><time datetime="2020-03">March 2020</time> - <time datetime="2020-06">June 2020</time>.</p>
+                    <p>Research title: Sparse-Dense Hybrid Retrieval.</p>
+                    <p>Mentor: Sunghyun Park, Ph.D.</p>
+                </article>
+            </section>
+
+            <section class="background-group" id="education" aria-labelledby="education-heading">
+                <h3 id="education-heading">Education</h3>
+                <article>
+                    <h4>Seoul National University - Ph.D. in Computer Science and Engineering</h4>
+                    <p class="metadata"><time datetime="2021">2021</time> - <time datetime="2026">2026</time>.</p>
+                    <p>Advisor: <a href="https://seungwonh.github.io/" target="_blank" rel="noopener noreferrer">Prof. Seung-won Hwang</a>.</p>
+                    <p>Doctoral dissertation: Feedback-Driven Alignment Framework for Robust Retrieval Agents in Unseen Domains.</p>
+                </article>
+
+                <article>
+                    <h4>Yonsei University - M.S. in Computer Science</h4>
+                    <p class="metadata"><time datetime="2019">2019</time> - <time datetime="2021">2021</time>.</p>
+                    <p>Advisor: <a href="https://seungwonh.github.io/" target="_blank" rel="noopener noreferrer">Prof. Seung-won Hwang</a>.</p>
+                    <p>Master's thesis: Orthogonal Disentanglement of Semantic and Symbolic Representation for Query-Document Matching.</p>
+                </article>
+
+                <article>
+                    <h4>Yonsei University - B.S. in Computer Science</h4>
+                    <p class="metadata"><time datetime="2015">2015</time> - <time datetime="2019">2019</time>.</p>
+                    <p>GPA: 4.06 / 4.5.</p>
+                </article>
+            </section>
+        </section>
+
+        <section id="research" aria-labelledby="research-heading">
+            <h2 id="research-heading">Research</h2>
+            <p>I aim to build reliable information-seeking agents that adapt to unfamiliar domains and improve through accumulated experience.</p>
 
             <article>
                 <h3>Robust Information-Seeking Agents</h3>
-                <p>I study agents that use retrieval, retrieval-state feedback, and test-time reasoning to search for information, refine queries, and make grounded decisions across unfamiliar domains.</p>
+                <p>I study how agents select retrieval actions, refine queries, and use test-time reasoning to answer complex questions with external evidence.</p>
             </article>
 
             <article>
                 <h3>Hybrid Retrieval and RAG</h3>
-                <p>I work on retrieval systems that combine corpus-level statistics, retrieval evidence, and complementary dense-sparse signals to improve domain adaptation, zero-shot retrieval, data generation, and retrieval-augmented generation.</p>
+                <p>I combine corpus-level statistics and complementary sparse and dense retrieval signals to improve data generation and retrieval-augmented generation.</p>
+            </article>
+
+            <article>
+                <h3>Feedback-Driven Adaptation</h3>
+                <p>I investigate how retrieval-state feedback and evidence quality can guide alignment and zero-shot adaptation to unseen domains.</p>
             </article>
 
             <article>
                 <h3>Agentic Memory</h3>
-                <p>I study how long-term memories can be generated from past trajectories, retrieved for future tasks, updated with new evidence, and managed efficiently under practical inference constraints.</p>
+                <p>I study how to generate memories from past trajectories, retrieve and update them for future tasks, and manage them under practical inference constraints.</p>
             </article>
         </section>
 
         <section id="publications" aria-labelledby="publications-heading">
-            <h2 id="publications-heading">Publications</h2>
+            <h2 id="publications-heading">Publications <span class="publication-count">17 papers</span></h2>
 
             <article>
                 <h3>Beyond Markovian Forgetfulness: Episodic Memory for Reasoning-Intensive Retrieval</h3>
@@ -338,31 +400,16 @@
             </article>
         </section>
 
-        <section id="education" aria-labelledby="education-heading">
-            <h2 id="education-heading">Education</h2>
+        <section id="service" aria-labelledby="service-heading">
+            <h2 id="service-heading">Academic Service</h2>
             <article>
-                <h3>Seoul National University - Ph.D. in Computer Science and Engineering</h3>
-                <p class="metadata"><time datetime="2021">2021</time> - <time datetime="2026">2026</time>.</p>
-                <p>Advisor: <a href="https://seungwonh.github.io/" target="_blank" rel="noopener noreferrer">Prof. Seung-won Hwang</a>.</p>
-                <p>Doctoral dissertation: Feedback-Driven Alignment Framework for Robust Retrieval Agents in Unseen Domains.</p>
-            </article>
-
-            <article>
-                <h3>Yonsei University - M.S. in Computer Science</h3>
-                <p class="metadata"><time datetime="2019">2019</time> - <time datetime="2021">2021</time>.</p>
-                <p>Advisor: <a href="https://seungwonh.github.io/" target="_blank" rel="noopener noreferrer">Prof. Seung-won Hwang</a>.</p>
-                <p>Master's thesis: Orthogonal Disentanglement of Semantic and Symbolic Representation for Query-Document Matching.</p>
-            </article>
-
-            <article>
-                <h3>Yonsei University - B.S. in Computer Science</h3>
-                <p class="metadata"><time datetime="2015">2015</time> - <time datetime="2019">2019</time>.</p>
-                <p>GPA: 4.06 / 4.5.</p>
+                <h3>Area Chair</h3>
+                <p class="metadata">ACL Rolling Review (ARR), <time datetime="2026">2026</time></p>
             </article>
         </section>
 
         <section id="awards" aria-labelledby="awards-heading">
-            <h2 id="awards-heading">Awards and Scholarships</h2>
+            <h2 id="awards-heading">Honors &amp; Awards</h2>
             <article>
                 <h3>BK21+ Outstanding Research Fellowship</h3>
                 <p class="metadata"><time datetime="2023">2023</time>. Korean Government Scholarship Program.</p>
@@ -376,39 +423,10 @@
                 <p class="metadata"><time datetime="2017">2017</time>. Yonsei University, undergraduate.</p>
             </article>
         </section>
-
-        <section id="experience" aria-labelledby="experience-heading">
-            <h2 id="experience-heading">Experience</h2>
-            <article>
-                <h3>KAIST - Postdoctoral Researcher</h3>
-                <p class="metadata"><time datetime="2026-03">March 2026</time> - present.</p>
-                <p>Research on information retrieval, retrieval-augmented generation, LLM-based agents, and agentic memory.</p>
-            </article>
-
-            <article>
-                <h3>NAVER Corp. - Research Intern</h3>
-                <p class="metadata"><time datetime="2020-03">March 2020</time> - <time datetime="2020-06">June 2020</time>.</p>
-                <p>Research title: Sparse-Dense Hybrid Retrieval.</p>
-                <p>Mentor: Sunghyun Park, Ph.D.</p>
-            </article>
-        </section>
-
-        <section id="contact" aria-labelledby="contact-heading">
-            <h2 id="contact-heading">Contact</h2>
-            <address>
-                Email: <a href="mailto:waylight3@snu.ac.kr">waylight3@snu.ac.kr</a><br>
-                GitHub: <a href="https://github.com/waylight3" target="_blank" rel="noopener noreferrer">GitHub</a><br>
-                LinkedIn: <a href="https://www.linkedin.com/in/dohyeon-lee-013a15362" target="_blank" rel="noopener noreferrer">LinkedIn</a><br>
-                Google Scholar: <a href="https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a><br>
-                ACL Anthology: <a href="https://aclanthology.org/people/dohyeon-lee/" target="_blank" rel="noopener noreferrer">ACL Anthology</a><br>
-                Semantic Scholar: <a href="https://www.semanticscholar.org/author/Dohyeon-Lee/2135607329" target="_blank" rel="noopener noreferrer">Semantic Scholar</a><br>
-                ORCID: <a href="https://orcid.org/0000-0002-3729-305X" target="_blank" rel="noopener noreferrer">ORCID</a>
-            </address>
-        </section>
     </main>
 
     <footer>
-        <p>Copyright 2026 Dohyeon Lee. Last updated: <time datetime="2026-05-28">May 28, 2026</time>.</p>
+        <p>Copyright 2026 Dohyeon Lee.</p>
     </footer>
 </body>
 </html>
