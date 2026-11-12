@@ -112,37 +112,6 @@
             box-shadow: var(--shadow);
         }
 
-        .quick-facts {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 1px;
-            margin: 0 0 3rem;
-            background: var(--line);
-            border-bottom: 1px solid var(--line);
-        }
-
-        .fact {
-            min-height: 116px;
-            padding: 1.1rem;
-            background: var(--paper);
-        }
-
-        .fact span {
-            display: block;
-            color: var(--muted);
-            font-size: 0.78rem;
-            font-weight: 750;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .fact strong {
-            display: block;
-            margin-top: 0.3rem;
-            font-size: 1.05rem;
-            line-height: 1.35;
-        }
-
         .profile-content {
             padding-bottom: 4rem;
         }
@@ -366,7 +335,6 @@
                 width: min(230px, 70vw);
             }
 
-            .quick-facts,
             .research-grid {
                 grid-template-columns: 1fr;
             }
@@ -379,10 +347,6 @@
 
             .publication {
                 grid-template-columns: 1fr;
-            }
-
-            .fact {
-                min-height: auto;
             }
         }
     </style>
@@ -415,21 +379,6 @@
                 <a href="https://orcid.org/0000-0002-3729-305X" target="_blank" rel="noopener noreferrer">ORCID</a>
             </address>
         </section>
-
-        <div class="quick-facts" aria-label="Profile highlights">
-            <div class="fact">
-                <span>Current</span>
-                <strong>Postdoctoral researcher, KAIST</strong>
-            </div>
-            <div class="fact">
-                <span>Ph.D.</span>
-                <strong>Seoul National University, 2026</strong>
-            </div>
-            <div class="fact">
-                <span>Focus</span>
-                <strong>Self-improving retrieval agents grounded in external evidence</strong>
-            </div>
-        </div>
     </header>
 
     <main class="shell profile-content">
