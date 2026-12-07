@@ -371,7 +371,7 @@
         <section class="contact-panel" id="contact" aria-labelledby="contact-heading">
             <h2 id="contact-heading">Contact</h2>
             <address class="contact-links">
-                <a href="mailto:waylight3@snu.ac.kr">waylight3@snu.ac.kr</a>
+                <a href="mailto:waylight3@naver.com">waylight3@naver.com</a>
                 <a href="https://github.com/waylight3" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/dohyeon-lee-013a15362" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
@@ -391,7 +391,8 @@
                     <ul class="timeline">
                         <li class="timeline-item">
                             <h4>KAIST - Postdoctoral Researcher</h4>
-                            <p class="meta">March 2026 - present</p>
+                            <p class="meta">March 2026 - present.</p>
+                            <p>Developed an episodic memory framework for reasoning-intensive retrieval (ACL 2026). Leading research on adaptive retriever routing during multi-step search and long-term agent memory to transfer retrieval experience across queries.</p>
                         </li>
 
                         <li class="timeline-item">
@@ -439,6 +440,10 @@
                     <article class="research-card">
                         <h3>Robust Information-Seeking Agents</h3>
                         <p>I study how agents select retrieval actions, refine queries, and use test-time reasoning to answer complex questions with external evidence.</p>
+                        <div class="publication-links">
+                            <a href="#paper-smr">SMR (EMNLP Findings 2025)</a>
+                            <a href="#paper-emr">EMR (ACL 2026)</a>
+                        </div>
                         <div class="tags">
                             <span class="tag">Agentic Retrieval</span>
                             <span class="tag">Query Refinement</span>
@@ -449,6 +454,10 @@
                     <article class="research-card">
                         <h3>Hybrid Retrieval and RAG</h3>
                         <p>I combine corpus-level statistics and complementary sparse and dense retrieval signals to improve data generation and retrieval-augmented generation.</p>
+                        <div class="publication-links">
+                            <a href="#paper-complementarity">Complementarity Objectives (ACL 2023)</a>
+                            <a href="#paper-ecorag">ECoRAG (ACL Findings 2025)</a>
+                        </div>
                         <div class="tags">
                             <span class="tag">Dense and Sparse Retrieval</span>
                             <span class="tag">Hybrid Retrieval</span>
@@ -459,6 +468,10 @@
                     <article class="research-card">
                         <h3>Feedback-Driven Adaptation</h3>
                         <p>I investigate how retrieval-state feedback and evidence quality can guide alignment and zero-shot adaptation to unseen domains.</p>
+                        <div class="publication-links">
+                            <a href="#paper-dada">DADA (ACL Findings 2024)</a>
+                            <a href="#paper-trag">tRAG (NAACL 2025)</a>
+                        </div>
                         <div class="tags">
                             <span class="tag">Domain Adaptation</span>
                             <span class="tag">Zero-shot Retrieval</span>
@@ -469,6 +482,9 @@
                     <article class="research-card">
                         <h3>Agentic Memory</h3>
                         <p>I study how to generate memories from past trajectories, retrieve and update them for future tasks, and manage them under practical inference constraints.</p>
+                        <div class="publication-links">
+                            <a href="#paper-emr">EMR (ACL 2026)</a>
+                        </div>
                         <div class="tags">
                             <span class="tag">Long-term Memory</span>
                             <span class="tag">Memory-augmented Agents</span>
@@ -483,6 +499,7 @@
                     <h2 id="publications-heading">Publications</h2>
                     <span class="section-note">18 papers</span>
                 </div>
+                <p class="section-note">* indicates equal contribution.</p>
                 <div class="publication-list">
                     <article class="publication">
                         <div class="venue">EMNLP 2026</div>
@@ -498,7 +515,7 @@
                     <article class="publication">
                         <div class="venue">ACL 2026</div>
                         <div>
-                            <h3>Beyond Markovian Forgetfulness: Episodic Memory for Reasoning-Intensive Retrieval</h3>
+                            <h3 id="paper-emr">Beyond Markovian Forgetfulness: Episodic Memory for Reasoning-Intensive Retrieval</h3>
                             <p class="authors"><strong>Dohyeon Lee</strong>, Yeonseok Jeong, and Seung-won Hwang.</p>
                             <div class="publication-links">
                                 <a href="https://aclanthology.org/2026.acl-long.1728.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -509,7 +526,7 @@
                     <article class="publication">
                         <div class="venue">EACL 2026</div>
                         <div>
-                            <h3>D3: Dynamic Docid Decoding for Multi-Intent Generative Retrieval</h3>
+                            <h3>D3: Dynamic DocID Decoding for Multi-Intent Generative Retrieval</h3>
                             <p class="authors">Jaeyoung Kim*, <strong>Dohyeon Lee*</strong>, Soona Hong*, and Seung-won Hwang.</p>
                             <p class="meta">Industry Track.</p>
                             <div class="publication-links">
@@ -521,7 +538,7 @@
                     <article class="publication">
                         <div class="venue">Findings of EMNLP 2025</div>
                         <div>
-                            <h3>From Token to Action: State Machine Reasoning to Mitigate Overthinking in Information Retrieval</h3>
+                            <h3 id="paper-smr">From Token to Action: State Machine Reasoning to Mitigate Overthinking in Information Retrieval</h3>
                             <p class="authors"><strong>Dohyeon Lee</strong>, Yeonseok Jeong, and Seung-won Hwang.</p>
                             <div class="publication-links">
                                 <a href="https://aclanthology.org/2025.findings-emnlp.371.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -532,7 +549,7 @@
                     <article class="publication">
                         <div class="venue">Findings of ACL 2025</div>
                         <div>
-                            <h3>ECoRAG: Evidentiality-guided Compression for Long Context RAG</h3>
+                            <h3 id="paper-ecorag">ECoRAG: Evidentiality-guided Compression for Long Context RAG</h3>
                             <p class="authors">Yeonseok Jeong, Jinsu Kim, <strong>Dohyeon Lee</strong>, and Seung-won Hwang.</p>
                             <div class="publication-links">
                                 <a href="https://aclanthology.org/2025.findings-acl.1365.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -554,7 +571,7 @@
                     <article class="publication">
                         <div class="venue">NAACL 2025</div>
                         <div>
-                            <h3>tRAG: Term-level Retrieval-Augmented Generation for Zero-shot Retrieval</h3>
+                            <h3 id="paper-trag">tRAG: Term-level Retrieval-Augmented Generation for Domain-Adaptive Retrieval</h3>
                             <p class="authors"><strong>Dohyeon Lee</strong>, Jongyoon Kim, Jihyuk Kim, Seung-won Hwang, and Joonsuk Park.</p>
                             <div class="publication-links">
                                 <a href="https://aclanthology.org/2025.naacl-long.334.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -576,7 +593,7 @@
                     <article class="publication">
                         <div class="venue">Findings of ACL 2024</div>
                         <div>
-                            <h3>DADA: Distribution-Aware Domain Adaptation of PLMs for Information Retrieval</h3>
+                            <h3 id="paper-dada">DADA: Distribution-Aware Domain Adaptation of PLMs for Information Retrieval</h3>
                             <p class="authors"><strong>Dohyeon Lee*</strong>, Jongyoon Kim*, Seung-won Hwang, and Joonsuk Park.</p>
                             <div class="publication-links">
                                 <a href="https://aclanthology.org/2024.findings-acl.825.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -626,7 +643,7 @@
                     <article class="publication">
                         <div class="venue">ACL 2023</div>
                         <div>
-                            <h3>On Complementarity Objectives for Hybrid Retrieval</h3>
+                            <h3 id="paper-complementarity">On Complementarity Objectives for Hybrid Retrieval</h3>
                             <p class="authors"><strong>Dohyeon Lee</strong>, Seung-won Hwang, Kyungjae Lee, Seungtaek Choi, and Sunghyun Park.</p>
                             <div class="publication-links">
                                 <a href="https://aclanthology.org/2023.acl-long.746.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -651,7 +668,7 @@
                     <article class="publication">
                         <div class="venue">AAAI 2023</div>
                         <div>
-                            <h3>Script, Language, Labels: Overcoming Three Discrepancies for Low-Resource Language Specialization</h3>
+                            <h3>Script, Language, and Labels: Overcoming Three Discrepancies for Low-Resource Language Specialization</h3>
                             <p class="authors">Jaeseong Lee, <strong>Dohyeon Lee</strong>, and Seung-won Hwang.</p>
                             <div class="publication-links">
                                 <a href="https://ojs.aaai.org/index.php/AAAI/article/view/26528/26300" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -684,7 +701,7 @@
                     <article class="publication">
                         <div class="venue">CIKM 2021</div>
                         <div>
-                            <h3>SCOPA: Soft Code-Switching, Pairwise Alignment for Zero-Shot Cross-lingual Transfer</h3>
+                            <h3>SCOPA: Soft Code-Switching and Pairwise Alignment for Zero-Shot Cross-lingual Transfer</h3>
                             <p class="authors"><strong>Dohyeon Lee*</strong>, Jaeseong Lee*, Gyewon Lee, Byung-Gon Chun, and Seung-won Hwang.</p>
                             <p class="meta">Short paper.</p>
                             <div class="publication-links">
