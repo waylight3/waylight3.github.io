@@ -1,454 +1,311 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dohyeon Lee - Academic Profile</title>
-    <meta name="description" content="Dohyeon Lee is a postdoctoral researcher at KAIST researching information retrieval, retrieval-augmented generation, LLM-based agents, and agentic memory.">
-    <link rel="canonical" href="https://waylight3.github.io/">
-    <meta property="og:title" content="Dohyeon Lee - Academic Profile">
-    <meta property="og:description" content="Postdoctoral researcher at KAIST researching information retrieval, retrieval-augmented generation, LLM-based agents, and agentic memory.">
-    <meta property="og:type" content="profile">
-    <meta property="og:url" content="https://waylight3.github.io/">
-    <meta property="og:image" content="https://waylight3.github.io/img/profile.jpg">
-    <style>
-        body {
-            max-width: 1040px;
-            margin: 0 auto;
-            padding: 2rem 1rem;
-            color: #1f2428;
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            line-height: 1.6;
-        }
-
-        header,
-        main,
-        footer {
-            margin-bottom: 2rem;
-        }
-
-        h1,
-        h2,
-        h3,
-        h4 {
-            line-height: 1.25;
-        }
-
-        h1 {
-            margin-bottom: 0.25rem;
-        }
-
-        h2 {
-            margin-top: 2.25rem;
-            border-bottom: 1px solid #d8dee4;
-            padding-bottom: 0.35rem;
-        }
-
-        a {
-            color: #0969da;
-        }
-
-        article {
-            margin: 1.2rem 0;
-        }
-
-        .profile-photo {
-            display: block;
-            width: 160px;
-            height: 160px;
-            object-fit: cover;
-            border-radius: 4px;
-            margin: 1rem 0;
-        }
-
-        .view-switcher {
-            display: flex;
-            justify-content: flex-end;
-            margin-bottom: 1rem;
-        }
-
-        .button-link {
-            display: inline-block;
-            padding: 0.65rem 0.9rem;
-            border: 1px solid #1f2428;
-            border-radius: 4px;
-            color: #1f2428;
-            text-decoration: none;
-            font-weight: 650;
-        }
-
-        .metadata {
-            color: #57606a;
-        }
-
-        .publication-count {
-            margin-left: 0.5rem;
-            color: #57606a;
-            font-size: 1rem;
-            font-weight: normal;
-            white-space: nowrap;
-        }
-
-        .publication-links {
-            margin-top: 0.35rem;
-        }
-
-        #publications article {
-            margin: 0.8rem 0;
-        }
-
-        #publications h3 {
-            margin: 0 0 0.15rem;
-        }
-
-        #publications p {
-            margin: 0.12rem 0;
-        }
-
-        #publications .publication-links {
-            margin-top: 0.25rem;
-        }
-
-        .background-group + .background-group {
-            margin-top: 2rem;
-        }
-
-        .background-group h4 {
-            margin: 1em 0;
-            font-size: 1.17em;
-        }
-
-        .contact-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem 1.25rem;
-            font-style: normal;
-        }
-
-        .contact-links a {
-            white-space: nowrap;
-        }
-    </style>
-    <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dohyeon Lee · Information Retrieval &amp; Natural Language Processing</title>
+<meta name="description" content="Dohyeon Lee is an InnoCORE Postdoctoral Researcher at KAIST studying information retrieval, memory in search agents, and domain adaptation.">
+<link rel="canonical" href="https://waylight3.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dohyeon Lee · Information Retrieval &amp; Natural Language Processing">
+<meta property="og:description" content="Dohyeon Lee is an InnoCORE Postdoctoral Researcher at KAIST studying information retrieval, memory in search agents, and domain adaptation.">
+<meta property="og:url" content="https://waylight3.github.io/">
+<meta property="og:image" content="https://waylight3.github.io/img/profile.jpg">
+<meta property="og:image:alt" content="Dohyeon Lee">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Dohyeon Lee",
+  "url": "https://waylight3.github.io/",
+  "image": "https://waylight3.github.io/img/profile.jpg",
+  "email": "waylight3@naver.com",
+  "jobTitle": "InnoCORE Postdoctoral Researcher",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "KAIST"
+  },
+  "alumniOf": [
     {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Dohyeon Lee",
-        "url": "https://waylight3.github.io/",
-        "image": "https://waylight3.github.io/img/profile.jpg",
-        "email": "waylight3@naver.com",
-        "jobTitle": "Postdoctoral Researcher",
-        "affiliation": {
-            "@type": "CollegeOrUniversity",
-            "name": "KAIST"
-        },
-        "alumniOf": [
-            {
-                "@type": "CollegeOrUniversity",
-                "name": "Seoul National University"
-            },
-            {
-                "@type": "CollegeOrUniversity",
-                "name": "Yonsei University"
-            }
-        ],
-        "knowsAbout": [
-            "Information Retrieval",
-            "Retrieval-Augmented Generation",
-            "LLM Agents",
-            "Agentic Retrieval",
-            "Agentic Memory",
-            "Long-term Memory",
-            "Zero-shot Retrieval",
-            "Domain Adaptation",
-            "Dense and Sparse Retrieval",
-            "Hybrid Retrieval",
-            "Query Refinement",
-            "Test-time Reasoning",
-            "Memory-augmented Agents"
-        ],
-        "sameAs": [
-            "https://github.com/waylight3",
-            "https://www.linkedin.com/in/dohyeon-lee-013a15362",
-            "https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ",
-            "https://aclanthology.org/people/dohyeon-lee/",
-            "https://www.semanticscholar.org/author/Dohyeon-Lee/2135607329",
-            "https://orcid.org/0000-0002-3729-305X"
-        ]
+      "@type": "CollegeOrUniversity",
+      "name": "Seoul National University"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Yonsei University"
     }
-    </script>
+  ],
+  "knowsAbout": [
+    "Natural Language Processing",
+    "Information Retrieval",
+    "Retrieval-Augmented Generation",
+    "LLM Agents",
+    "Agentic Retrieval",
+    "Agentic Memory",
+    "Long-term Memory",
+    "Zero-shot Retrieval",
+    "Domain Adaptation",
+    "Dense and Sparse Retrieval",
+    "Hybrid Retrieval",
+    "Query Refinement",
+    "Test-time Reasoning",
+    "Memory-augmented Agents"
+  ],
+  "sameAs": [
+    "https://github.com/waylight3",
+    "https://www.linkedin.com/in/dohyeon-lee-013a15362",
+    "https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ",
+    "https://aclanthology.org/people/dohyeon-lee/",
+    "https://www.semanticscholar.org/author/Dohyeon-Lee/2135607329",
+    "https://orcid.org/0000-0002-3729-305X"
+  ]
+}
+</script>
+<style>
+:root{--ink:#192c35;--blue:#0c5b60;--muted:#526369;--line:#d8e1df;--paper:#fdfdfb;--warm:#993f22;--serif:Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif}
+*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}body:before{display:block;height:4px;background:var(--blue);content:""}
+a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#9ebdbb}a:hover,a:focus-visible{color:var(--warm);text-decoration:underline}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #26858a;outline-offset:4px}
+header,main,footer{width:min(960px,90%);margin-inline:auto}nav,.jump,.contact,.section-heading,.controls,.resources,footer,.more-links{display:flex;flex-wrap:wrap;align-items:center}
+nav{justify-content:space-between;gap:14px;padding:21px 0 19px;border-bottom:1px solid var(--line);font-size:14px;font-weight:550}
+.jump{gap:9px 24px}nav a,.contact a,footer a,.more-links a,.resources a{text-decoration:none}nav .jump a{color:var(--muted)}nav .jump a:hover{color:var(--blue)}.cv{font-weight:700;display:inline-flex;align-items:center;gap:6px}.cv svg{height:14px;width:14px}
+h1,h2,h3,h4,p,dl,dd{margin:0}h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.035em;line-height:1.14}
+h1{font-size:clamp(40px,5.8vw,57px)}h2{font-size:32px;letter-spacing:-.026em}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 148px;gap:0 48px;padding:43px 0 39px;align-items:start}
+.hero img{grid-area:1/2/4/3;border-radius:7px;width:148px;height:148px;object-fit:cover;margin-top:5px}
+.identity{grid-area:1/1}.role{color:var(--blue);font-size:17px;margin-top:6px;font-weight:550}
+.bio{grid-area:2/1;max-width:735px;line-height:1.62;font-size:17px;margin:17px 0 16px}
+.contact{grid-area:3/1;gap:6px 19px;font-size:14px;font-weight:600}.contact a:first-child{font-weight:500}
+section{margin:0 0 40px}
+.section-heading{gap:16px 24px;justify-content:space-between;border-bottom:1.5px solid #31555d;padding:0 0 12px;align-items:flex-end}
+.controls{gap:18px;align-items:flex-end}.controls button{font-size:14px;color:var(--muted);background:none;padding:5px 0 10px;border:0;border-bottom:3px solid transparent;margin-bottom:-13px}.controls button:hover,.controls button[aria-pressed=true]{color:var(--blue);border-color:var(--blue)}.controls button[aria-pressed=true]{font-weight:650}
+.paper,.entry{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;border-bottom:1px solid var(--line);padding:20px 0}
+.paper:last-child,.entry:last-child{border-bottom:none}
+.venue,dt,.eyebrow{color:var(--blue);font-size:14px;font-weight:600;line-height:1.5;letter-spacing:.005em}.venue{padding-top:2px}.venue>span{display:block}.oral,.track{margin-top:3px;font-size:13px}
+.oral{color:var(--warm);font-weight:650}.track{font-weight:400;color:var(--muted)}
+.citation h3{font:600 19px/1.32 var(--serif);letter-spacing:-.012em}.citation h3 a{color:inherit;text-decoration:none}.citation h3 a:hover{color:var(--blue);text-decoration:underline}
+.authors,.note,.small,.entry p,.entry dd{font-size:14.5px;color:var(--muted);line-height:1.52}.authors{margin-top:5px}.authors strong{color:var(--ink);font-weight:650}sup{line-height:0}
+.contribution{font-size:15px;line-height:1.5;margin-top:7px;color:#2d4047;max-width:50em}
+.resources{gap:14px;font-size:13.5px;font-weight:600;margin-top:8px}.resources a{border-bottom:1px solid #bad1ce}
+.note{border-top:1px solid var(--line);font-size:13px;padding-top:10px}
+.entry{padding:14px 0}.entry dd>strong,.entry h3{font:600 16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink)}
+.entry p{margin-top:2px}.entry dd .sub{font-size:14px;margin-left:6px}
+.eyebrow{margin-top:19px}
+#mentoring .small{margin:14px 0 3px}
+#publicationList[hidden],.paper[hidden],[hidden]{display:none!important}
+#publicationList .paper:target{background:#eff7f4}
+footer{padding:23px 0 36px;border-top:1px solid #bccdca;gap:8px 20px;justify-content:space-between;color:var(--muted);font-size:13px}.more-links{gap:6px 17px}
+@media(max-width:800px){
+ .paper,.entry{grid-template-columns:130px minmax(0,1fr);gap:18px}.hero{grid-template-columns:minmax(0,1fr) 120px;gap:0 24px;padding-top:35px}.hero img{width:120px;height:120px}.contact{grid-column:1/-1}.bio{font-size:16px}.jump{gap:9px 15px}.contact{gap:7px 15px}
+}
+@media(max-width:650px){
+ header,main,footer{width:90%}nav{font-size:13px;gap:12px;padding:16px 0}.jump{gap:6px 14px}.jump a:nth-child(4),.jump a:nth-child(5){display:none}
+ .hero{grid-template-columns:minmax(0,1fr) 88px;gap:0 14px;padding:27px 0 30px;align-items:center}.hero img{width:88px;height:88px;grid-area:1/2;margin-top:0}.identity{min-width:0}h1{font-size:clamp(30px,7.8vw,40px)}h2{font-size:28px}.role{font-size:14px;line-height:1.38}.bio{grid-column:1/-1;line-height:1.58;margin:17px 0 13px}.contact{gap:5px 14px;font-size:13px}
+ .paper,.entry{grid-template-columns:minmax(0,1fr);gap:5px}.paper{padding:17px 0}.venue,dt{padding:0;font-size:13px}.venue>span{display:inline}.venue>span+span{margin-left:6px}.section-heading{gap:10px 25px}.controls{gap:15px}.controls button{font-size:13px}.citation h3{font-size:18px}.entry{padding:13px 0;gap:4px}section{margin-bottom:33px}.authors,.entry dd,.entry p{font-size:14px}.contribution{font-size:14.5px}
+}
+@media(max-width:430px){.jump a:nth-child(3){display:none}.contact a:first-child{width:100%}.hero{grid-template-columns:minmax(0,1fr) 72px}.hero img{width:72px;height:72px}.controls{gap:13px}.controls button{font-size:12.5px}}
+@media print{
+ @page{margin:17mm}body{background:white;font-size:10.5pt}header,body:before,footer,.controls,.resources{display:none!important}.hero{padding:5px 0 20px}.hero img{width:95px;height:95px;justify-self:end}main{width:100%}a{text-decoration:none;color:inherit}section{margin-bottom:21px}
+ .paper,.entry,.paper[hidden]{display:grid!important;grid-template-columns:112px minmax(0,1fr);gap:16px;break-inside:avoid;padding:9px 0}h1{font-size:31pt}h2{font-size:19pt}.section-heading{break-after:avoid}.citation h3{font-size:12pt}.bio,.role,.entry dd>strong{font-size:11pt}.authors,.contribution,.entry dd,.entry p,.venue,dt{font-size:9.5pt}
+}
+</style>
 </head>
-<body>
-    <header>
-        <div class="view-switcher">
-            <a class="button-link" href="./profile.html">View Designed Profile</a>
-        </div>
-        <img src="img/profile.jpg" alt="Dohyeon Lee" class="profile-photo" width="160" height="160">
-        <h1>Dohyeon Lee</h1>
-        <p>Postdoctoral researcher at KAIST (Korea Advanced Institute of Science and Technology) since 2026.</p>
-        <p>My research interests include information retrieval, retrieval-augmented generation, LLM-based agents, and agentic memory.</p>
-        <p><a href="./Dohyeon_Lee_CV.pdf" download>Download CV</a></p>
+<body id="top">
+<header><nav aria-label="Main navigation">
+<div class="jump"><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#mentoring">Mentoring</a><a href="#talks">Talks</a><a href="#service">Service</a></div>
+<a class="cv" href="https://waylight3.github.io/Dohyeon_Lee_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF) <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</nav></header>
+<main>
+<section class="hero" id="research" aria-labelledby="name">
+<div class="identity" id="research-heading"><h1 id="name"><span id="profile-title">Dohyeon Lee</span></h1><p class="role">InnoCORE Postdoctoral Researcher at KAIST</p></div>
+<img src="img/profile.jpg" width="148" height="148" alt="Dohyeon Lee">
+<p class="bio">I work on natural language processing and information retrieval. I study how search agents use the evidence they find to decide what to look for next. My current work explores how agents can reuse search strategies across questions and adapt to new domains.</p>
+<div class="contact" id="contact"><a id="contact-heading" href="mailto:waylight3@naver.com">waylight3@naver.com</a>
+<a href="https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ">Google Scholar</a><a href="https://github.com/waylight3">GitHub</a><a href="https://aclanthology.org/people/dohyeon-lee/">ACL Anthology</a></div>
+</section>
+<section id="publications" aria-labelledby="pubtitle">
+<div class="section-heading" id="publications-heading"><h2 id="pubtitle">Publications</h2>
+<div class="controls" hidden role="group" aria-label="Choose publications">
+<button type="button" aria-controls="publicationList" data-filter="selected" aria-pressed="true">Selected (5)</button>
+<button type="button" aria-controls="publicationList" data-filter="all" aria-pressed="false">All (18)</button>
+<button type="button" aria-controls="publicationList" data-filter="first" aria-pressed="false">First or co-first (8)</button>
+</div></div>
+<div id="publicationList">
+<article id="paper-gr2" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>EMNLP 2026</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2026.emnlp-main.1928/" target="_blank" rel="noopener noreferrer">GR²: Mitigating Granularity Collapse via Adaptive Query Routing in Generative Retrieval</a></h3><p class="authors">Soona Hong, <strong>Dohyeon Lee</strong>, Jaeyoung Kim, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2026.emnlp-main.1928.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
 
-        <section id="contact" aria-labelledby="contact-heading">
-            <h2 id="contact-heading">Contact</h2>
-            <address class="contact-links">
-                <a href="mailto:waylight3@naver.com">waylight3@naver.com</a>
-                <a href="https://github.com/waylight3" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://www.linkedin.com/in/dohyeon-lee-013a15362" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://scholar.google.com/citations?user=Gjk6Zk0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-                <a href="https://aclanthology.org/people/dohyeon-lee/" target="_blank" rel="noopener noreferrer">ACL Anthology</a>
-                <a href="https://www.semanticscholar.org/author/Dohyeon-Lee/2135607329" target="_blank" rel="noopener noreferrer">Semantic Scholar</a>
-                <a href="https://orcid.org/0000-0002-3729-305X" target="_blank" rel="noopener noreferrer">ORCID</a>
-            </address>
-        </section>
-    </header>
+<article id="paper-emr" class="paper" data-first="1" data-selected="1">
+ <div class="venue"><span>ACL 2026</span> <span class="oral">Oral</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2026.acl-long.1728/" target="_blank" rel="noopener noreferrer">Beyond Markovian Forgetfulness: Episodic Memory for Reasoning-Intensive Retrieval</a></h3><p class="authors"><strong>Dohyeon Lee</strong>, Yeonseok Jeong, and Seung-won Hwang</p><p class="contribution">EMR lets a search agent revisit earlier search states so it can avoid repeating unsuccessful steps.</p>
+ <div class="resources"><a href="https://aclanthology.org/2026.acl-long.1728.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://github.com/ldilab/EMR" target="_blank" rel="noopener noreferrer">Code</a></div></div>
+</article>
 
-    <main>
-        <section id="education-experience" aria-labelledby="education-experience-heading">
-            <h2 id="education-experience-heading">Education &amp; Experience</h2>
-            <section class="background-group" id="experience" aria-labelledby="experience-heading">
-                <h3 id="experience-heading">Experience</h3>
-                <article>
-                    <h4>KAIST - Postdoctoral Researcher</h4>
-                    <p class="metadata"><time datetime="2026">2026</time> – Present</p>
-                    <p>Developed an episodic memory framework for reasoning-intensive retrieval (ACL 2026). Leading research on adaptive retriever routing during multi-step search and long-term agent memory to transfer retrieval experience across queries.</p>
-                </article>
+<article id="paper-d3" class="paper" data-first="1" data-selected="0">
+ <div class="venue"><span>EACL 2026</span> <span class="track">Industry Track</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2026.eacl-industry.58/" target="_blank" rel="noopener noreferrer">D3: Dynamic Docid Decoding for Multi-Intent Generative Retrieval</a></h3><p class="authors">Jaeyoung Kim<sup>*</sup>, <strong>Dohyeon Lee</strong><sup>*</sup>, Soona Hong<sup>*</sup>, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2026.eacl-industry.58.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
 
-                <article>
-                    <h4>NAVER Corp. - Research Intern, Question Answering</h4>
-                    <p class="metadata"><time datetime="2020">2020</time></p>
-                    <p>Research title: Sparse-Dense Hybrid Retrieval.</p>
-                    <p>Mentor: Sunghyun Park, Ph.D.</p>
-                </article>
-            </section>
+<article id="paper-smr" class="paper" data-first="1" data-selected="1">
+ <div class="venue"><span>Findings of EMNLP 2025</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2025.findings-emnlp.371/" target="_blank" rel="noopener noreferrer">From Token to Action: State Machine Reasoning to Mitigate Overthinking in Information Retrieval</a></h3><p class="authors"><strong>Dohyeon Lee</strong>, Yeonseok Jeong, and Seung-won Hwang</p><p class="contribution">SMR gives a search agent three choices at each step. It can refine the query, rerank the documents, or stop searching.</p>
+ <div class="resources"><a href="https://aclanthology.org/2025.findings-emnlp.371.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://github.com/ldilab/SMR" target="_blank" rel="noopener noreferrer">Code</a></div></div>
+</article>
 
-            <section class="background-group" id="education" aria-labelledby="education-heading">
-                <h3 id="education-heading">Education</h3>
-                <article>
-                    <h4>Seoul National University - Ph.D. in Computer Science and Engineering</h4>
-                    <p class="metadata"><time datetime="2021">2021</time> - <time datetime="2026">2026</time>.</p>
-                    <p>Advisor: <a href="https://seungwonh.github.io/" target="_blank" rel="noopener noreferrer">Prof. Seung-won Hwang</a>.</p>
-                    <p>Doctoral dissertation: Feedback-Driven Alignment Framework for Robust Retrieval Agents in Unseen Domains.</p>
-                </article>
+<article id="paper-ecorag" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>Findings of ACL 2025</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2025.findings-acl.1365/" target="_blank" rel="noopener noreferrer">ECoRAG: Evidentiality-guided Compression for Long Context RAG</a></h3><p class="authors">Yeonseok Jeong, Jinsu Kim, <strong>Dohyeon Lee</strong>, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2025.findings-acl.1365.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://github.com/ldilab/ECoRAG" target="_blank" rel="noopener noreferrer">Code</a></div></div>
+</article>
 
-                <article>
-                    <h4>Yonsei University - M.S. in Computer Science</h4>
-                    <p class="metadata"><time datetime="2019">2019</time> - <time datetime="2021">2021</time>.</p>
-                    <p>Advisor: <a href="https://seungwonh.github.io/" target="_blank" rel="noopener noreferrer">Prof. Seung-won Hwang</a>.</p>
-                    <p>Master's thesis: Orthogonal Disentanglement of Semantic and Symbolic Representation for Query-Document Matching.</p>
-                </article>
+<article id="paper-referentiability" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>NAACL 2025</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2025.naacl-long.276/" target="_blank" rel="noopener noreferrer">Query-focused Referentiability Learning for Zero-shot Retrieval</a></h3><p class="authors">Jaeyoung Kim, <strong>Dohyeon Lee</strong>, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2025.naacl-long.276.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
 
-                <article>
-                    <h4>Yonsei University - B.S. in Computer Science</h4>
-                    <p class="metadata"><time datetime="2015">2015</time> - <time datetime="2019">2019</time>.</p>
-                    <p>GPA: 4.06 / 4.5.</p>
-                </article>
-            </section>
-        </section>
+<article id="paper-trag" class="paper" data-first="1" data-selected="1">
+ <div class="venue"><span>NAACL 2025</span> <span class="oral">Oral</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2025.naacl-long.334/" target="_blank" rel="noopener noreferrer">tRAG: Term-level Retrieval-Augmented Generation for Domain-Adaptive Retrieval</a></h3><p class="authors"><strong>Dohyeon Lee</strong>, Jongyoon Kim, Jihyuk Kim, Seung-won Hwang, and Joonsuk Park</p><p class="contribution">tRAG retrieves domain-specific terms to generate training queries that use words missing from the source document.</p>
+ <div class="resources"><a href="https://aclanthology.org/2025.naacl-long.334.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
 
-        <section id="research" aria-labelledby="research-heading">
-            <h2 id="research-heading">Research</h2>
-            <p>I aim to build reliable information-seeking agents that adapt to unfamiliar domains and improve through accumulated experience.</p>
+<article id="paper-speech-noise" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>EMNLP 2024</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2024.emnlp-main.1149/" target="_blank" rel="noopener noreferrer">Interventional Speech Noise Injection for ASR Generalizable Spoken Language Understanding</a></h3><p class="authors">YeonJoon Jung, Jaeseong Lee, Seungtaek Choi, <strong>Dohyeon Lee</strong>, Minsoo Kim, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2024.emnlp-main.1149.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
 
-            <article>
-                <h3>Robust Information-Seeking Agents</h3>
-                <p>I study how agents select retrieval actions, refine queries, and use test-time reasoning to answer complex questions with external evidence.</p>
-                <p class="metadata"><a href="#paper-smr">SMR</a> &middot; <a href="#paper-emr">EMR</a></p>
-            </article>
+<article id="paper-dada" class="paper" data-first="1" data-selected="1">
+ <div class="venue"><span>Findings of ACL 2024</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2024.findings-acl.825/" target="_blank" rel="noopener noreferrer">DADA: Distribution-Aware Domain Adaptation of PLMs for Information Retrieval</a></h3><p class="authors"><strong>Dohyeon Lee</strong><sup>*</sup>, Jongyoon Kim<sup>*</sup>, Seung-won Hwang, and Joonsuk Park</p><p class="contribution">DADA uses term distributions from individual documents and the full corpus to adapt a retriever without changing how it runs at inference time.</p>
+ <div class="resources"><a href="https://aclanthology.org/2024.findings-acl.825.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://github.com/ldilab/DADA" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://underline.io/events/466/posters/18221/poster/102068-dada-distribution-aware-domain-adaptation-of-plms-for-information-retrieval?tab=Video" target="_blank" rel="noopener noreferrer">Video</a> <a href="https://underline.io/events/466/posters/18221/poster/102068-dada-distribution-aware-domain-adaptation-of-plms-for-information-retrieval?tab=Poster" target="_blank" rel="noopener noreferrer">Poster</a></div></div>
+</article>
 
-            <article>
-                <h3>Hybrid Retrieval and RAG</h3>
-                <p>I combine corpus-level statistics and complementary sparse and dense retrieval signals to improve data generation and retrieval-augmented generation.</p>
-                <p class="metadata"><a href="#paper-complementarity">Complementarity Objectives</a> &middot; <a href="#paper-ecorag">ECoRAG</a></p>
-            </article>
+<article id="paper-hil" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>NAACL 2024</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2024.naacl-long.437/" target="_blank" rel="noopener noreferrer">HIL: Hybrid Isotropy Learning for Zero-shot Performance in Dense Retrieval</a></h3><p class="authors">Jaeyoung Kim, <strong>Dohyeon Lee</strong>, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2024.naacl-long.437.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://underline.io/events/458/posters/17936/poster/97883-hil-hybrid-isotropy-learning-for-zero-shot-performance-in-dense-retrieval?tab=Video" target="_blank" rel="noopener noreferrer">Video</a> <a href="https://underline.io/events/458/posters/17936/poster/97883-hil-hybrid-isotropy-learning-for-zero-shot-performance-in-dense-retrieval?tab=Poster" target="_blank" rel="noopener noreferrer">Poster</a></div></div>
+</article>
 
-            <article>
-                <h3>Feedback-Driven Adaptation</h3>
-                <p>I investigate how retrieval-state feedback and evidence quality can guide alignment and zero-shot adaptation to unseen domains.</p>
-                <p class="metadata"><a href="#paper-dada">DADA</a> &middot; <a href="#paper-trag">tRAG</a></p>
-            </article>
+<article id="paper-scriptmix" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>NAACL 2024</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2024.naacl-long.357/" target="_blank" rel="noopener noreferrer">ScriptMix: Mixing Scripts for Low-resource Language Parsing</a></h3><p class="authors">Jaeseong Lee, <strong>Dohyeon Lee</strong>, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2024.naacl-long.357.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://underline.io/events/458/posters/17468/poster/97741-scriptmix-mixing-scripts-for-low-resource-language-parsing?tab=Video" target="_blank" rel="noopener noreferrer">Video</a> <a href="https://underline.io/events/458/posters/17468/poster/97741-scriptmix-mixing-scripts-for-low-resource-language-parsing?tab=Poster" target="_blank" rel="noopener noreferrer">Poster</a></div></div>
+</article>
 
-            <article>
-                <h3>Agentic Memory</h3>
-                <p>I study how to generate memories from past trajectories, retrieve and update them for future tasks, and manage them under practical inference constraints.</p>
-                <p class="metadata"><a href="#paper-emr">EMR</a></p>
-            </article>
-        </section>
+<article id="paper-event-spans" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>EACL 2024</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2024.eacl-long.101/" target="_blank" rel="noopener noreferrer">Chaining Event Spans for Temporal Relation Grounding</a></h3><p class="authors">Jongho Kim, <strong>Dohyeon Lee</strong>, Minsoo Kim, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2024.eacl-long.101.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
 
-        <section id="publications" aria-labelledby="publications-heading">
-            <h2 id="publications-heading">Publications <span class="publication-count">18 papers</span></h2>
-            <p class="metadata">* indicates equal contribution.</p>
+<article id="paper-complementarity" class="paper" data-first="1" data-selected="1">
+ <div class="venue"><span>ACL 2023</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2023.acl-long.746/" target="_blank" rel="noopener noreferrer">On Complementarity Objectives for Hybrid Retrieval</a></h3><p class="authors"><strong>Dohyeon Lee</strong>, Seung-won Hwang, Kyungjae Lee, Seungtaek Choi, and Sunghyun Park</p><p class="contribution">We introduced the Ratio of Complementarity (RoC) objective to train dense retrievers to complement lexical search.</p>
+ <div class="resources"><a href="https://aclanthology.org/2023.acl-long.746.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://underline.io/lecture/77199-on-complementarity-objectives-for-hybrid-retrieval" target="_blank" rel="noopener noreferrer">Presentation</a></div></div>
+</article>
 
-            <article>
-                <h3>GR<sup>2</sup>: Mitigating Granularity Collapse via Adaptive Query Routing in Generative Retrieval</h3>
-                <p>Soona Hong, <strong>Dohyeon Lee</strong>, Jaeyoung Kim, and Seung-won Hwang.</p>
-                <p class="metadata">EMNLP 2026.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2026.emnlp-main.1928.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
+<article id="paper-c2lir" class="paper" data-first="1" data-selected="0">
+ <div class="venue"><span>ECIR 2023</span> <span class="track">Short paper</span></div>
+ <div class="citation"><h3><a href="https://link.springer.com/chapter/10.1007/978-3-031-28238-6_37" target="_blank" rel="noopener noreferrer">C²LIR: Continual Cross-Lingual Transfer for Low-Resource Information Retrieval</a></h3><p class="authors">Jaeseong Lee<sup>*</sup>, <strong>Dohyeon Lee</strong><sup>*</sup>, Jongho Kim, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://link.springer.com/chapter/10.1007/978-3-031-28238-6_37" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
+</article>
 
-            <article>
-                <h3 id="paper-emr">Beyond Markovian Forgetfulness: Episodic Memory for Reasoning-Intensive Retrieval</h3>
-                <p><strong>Dohyeon Lee</strong>, Yeonseok Jeong, and Seung-won Hwang.</p>
-                <p class="metadata">ACL 2026.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2026.acl-long.1728.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
+<article id="paper-sl2" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>AAAI 2023</span></div>
+ <div class="citation"><h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/26528" target="_blank" rel="noopener noreferrer">Script, Language, and Labels: Overcoming Three Discrepancies for Low-Resource Language Specialization</a></h3><p class="authors">Jaeseong Lee, <strong>Dohyeon Lee</strong>, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/26528/26300" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
 
-            <article>
-                <h3>D3: Dynamic DocID Decoding for Multi-Intent Generative Retrieval</h3>
-                <p>Jaeyoung Kim*, <strong>Dohyeon Lee*</strong>, Soona Hong*, and Seung-won Hwang.</p>
-                <p class="metadata">EACL 2026, Industry Track.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2026.eacl-industry.58.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
+<article id="paper-world-models" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>EMNLP 2022</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2022.emnlp-main.86/" target="_blank" rel="noopener noreferrer">PLM-based World Models for Text-based Games</a></h3><p class="authors">Minsoo Kim, Yeonjoon Jung, <strong>Dohyeon Lee</strong>, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://aclanthology.org/2022.emnlp-main.86.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
 
-            <article>
-                <h3 id="paper-smr">From Token to Action: State Machine Reasoning to Mitigate Overthinking in Information Retrieval</h3>
-                <p><strong>Dohyeon Lee</strong>, Yeonseok Jeong, and Seung-won Hwang.</p>
-                <p class="metadata">Findings of EMNLP 2025.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2025.findings-emnlp.371.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
+<article id="paper-multi-hop-qa" class="paper" data-first="1" data-selected="0">
+ <div class="venue"><span>CIKM 2021</span> <span class="track">Short paper</span></div>
+ <div class="citation"><h3><a href="https://dl.acm.org/doi/10.1145/3459637.3482176" target="_blank" rel="noopener noreferrer">SCOPA: Soft Code-Switching and Pairwise Alignment for Zero-Shot Cross-lingual Transfer</a></h3><p class="authors"><strong>Dohyeon Lee</strong><sup>*</sup>, Jaeseong Lee<sup>*</sup>, Gyewon Lee, Byung-Gon Chun, and Seung-won Hwang</p>
+ <div class="resources"><a href="https://dl.acm.org/doi/pdf/10.1145/3459637.3482176" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
+</article>
 
-            <article>
-                <h3 id="paper-ecorag">ECoRAG: Evidentiality-guided Compression for Long Context RAG</h3>
-                <p>Yeonseok Jeong, Jinsu Kim, <strong>Dohyeon Lee</strong>, and Seung-won Hwang.</p>
-                <p class="metadata">Findings of ACL 2025.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2025.findings-acl.1365.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3>Query-focused Referentiability Learning for Zero-shot Retrieval</h3>
-                <p>Jaeyoung Kim, <strong>Dohyeon Lee</strong>, and Seung-won Hwang.</p>
-                <p class="metadata">NAACL 2025.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2025.naacl-long.276.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3 id="paper-trag">tRAG: Term-level Retrieval-Augmented Generation for Domain-Adaptive Retrieval</h3>
-                <p><strong>Dohyeon Lee</strong>, Jongyoon Kim, Jihyuk Kim, Seung-won Hwang, and Joonsuk Park.</p>
-                <p class="metadata">NAACL 2025.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2025.naacl-long.334.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3>Interventional Speech Noise Injection for ASR Generalizable Spoken Language Understanding</h3>
-                <p>YeonJoon Jung, Jaeseong Lee, Seungtaek Choi, <strong>Dohyeon Lee</strong>, Minsoo Kim, and Seung-won Hwang.</p>
-                <p class="metadata">EMNLP 2024.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2024.emnlp-main.1149.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3 id="paper-dada">DADA: Distribution-Aware Domain Adaptation of PLMs for Information Retrieval</h3>
-                <p><strong>Dohyeon Lee*</strong>, Jongyoon Kim*, Seung-won Hwang, and Joonsuk Park.</p>
-                <p class="metadata">Findings of ACL 2024.</p>
-                <p class="publication-links">
-                    <a href="https://aclanthology.org/2024.findings-acl.825.pdf" target="_blank" rel="noopener noreferrer">Paper</a>;
-                    <a href="https://underline.io/events/466/posters/18221/poster/102068-dada-distribution-aware-domain-adaptation-of-plms-for-information-retrieval?tab=Video" target="_blank" rel="noopener noreferrer">Slides</a>;
-                    <a href="https://underline.io/events/466/posters/18221/poster/102068-dada-distribution-aware-domain-adaptation-of-plms-for-information-retrieval?tab=Poster" target="_blank" rel="noopener noreferrer">Poster</a>
-                </p>
-            </article>
-
-            <article>
-                <h3>HIL: Hybrid Isotropy Learning for Zero-shot Performance in Dense Retrieval</h3>
-                <p>Jaeyoung Kim, <strong>Dohyeon Lee</strong>, and Seung-won Hwang.</p>
-                <p class="metadata">NAACL 2024.</p>
-                <p class="publication-links">
-                    <a href="https://aclanthology.org/2024.naacl-long.437.pdf" target="_blank" rel="noopener noreferrer">Paper</a>;
-                    <a href="https://underline.io/events/458/posters/17936/poster/97883-hil-hybrid-isotropy-learning-for-zero-shot-performance-in-dense-retrieval?tab=Video" target="_blank" rel="noopener noreferrer">Slides</a>;
-                    <a href="https://underline.io/events/458/posters/17936/poster/97883-hil-hybrid-isotropy-learning-for-zero-shot-performance-in-dense-retrieval?tab=Poster" target="_blank" rel="noopener noreferrer">Poster</a>
-                </p>
-            </article>
-
-            <article>
-                <h3>Script-mix: Mixing Scripts for Low-resource Language Parsing</h3>
-                <p>Jaeseong Lee, <strong>Dohyeon Lee</strong>, and Seung-won Hwang.</p>
-                <p class="metadata">NAACL 2024.</p>
-                <p class="publication-links">
-                    <a href="https://aclanthology.org/2024.naacl-long.357.pdf" target="_blank" rel="noopener noreferrer">Paper</a>;
-                    <a href="https://underline.io/events/458/posters/17468/poster/97741-scriptmix-mixing-scripts-for-low-resource-language-parsing?tab=Video" target="_blank" rel="noopener noreferrer">Slides</a>;
-                    <a href="https://underline.io/events/458/posters/17468/poster/97741-scriptmix-mixing-scripts-for-low-resource-language-parsing?tab=Poster" target="_blank" rel="noopener noreferrer">Poster</a>
-                </p>
-            </article>
-
-            <article>
-                <h3>Chaining Event Spans for Temporal Relation Grounding</h3>
-                <p>Jongho Kim, <strong>Dohyeon Lee</strong>, Minsoo Kim, and Seung-won Hwang.</p>
-                <p class="metadata">EACL 2024.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2024.eacl-long.101.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3 id="paper-complementarity">On Complementarity Objectives for Hybrid Retrieval</h3>
-                <p><strong>Dohyeon Lee</strong>, Seung-won Hwang, Kyungjae Lee, Seungtaek Choi, and Sunghyun Park.</p>
-                <p class="metadata">ACL 2023.</p>
-                <p class="publication-links">
-                    <a href="https://aclanthology.org/2023.acl-long.746.pdf" target="_blank" rel="noopener noreferrer">Paper</a>;
-                    <a href="https://underline.io/lecture/77199-on-complementarity-objectives-for-hybrid-retrieval" target="_blank" rel="noopener noreferrer">Slides</a>;
-                    <a href="https://underline.io/lecture/77199-on-complementarity-objectives-for-hybrid-retrieval" target="_blank" rel="noopener noreferrer">Poster</a>
-                </p>
-            </article>
-
-            <article>
-                <h3>C2LIR: Continual Cross-lingual Transfer for Low-Resource Information Retrieval</h3>
-                <p>Jaeseong Lee*, <strong>Dohyeon Lee*</strong>, Jongho Kim, and Seung-won Hwang.</p>
-                <p class="metadata">ECIR 2023, short paper.</p>
-                <p class="publication-links"><a href="https://link.springer.com/chapter/10.1007/978-3-031-28238-6_37" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3>Script, Language, and Labels: Overcoming Three Discrepancies for Low-Resource Language Specialization</h3>
-                <p>Jaeseong Lee, <strong>Dohyeon Lee</strong>, and Seung-won Hwang.</p>
-                <p class="metadata">AAAI 2023.</p>
-                <p class="publication-links"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/26528/26300" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3>PLM-based World Models for Text-based Games</h3>
-                <p>Minsoo Kim, Yeonjoon Jung, <strong>Dohyeon Lee</strong>, and Seung-won Hwang.</p>
-                <p class="metadata">EMNLP 2022.</p>
-                <p class="publication-links"><a href="https://aclanthology.org/2022.emnlp-main.86.pdf" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3>Robustifying Multi-hop QA through Pseudo-Evidentiality Training</h3>
-                <p>Kyungjae Lee, Seung-won Hwang, Sang-eun Han, and <strong>Dohyeon Lee</strong>.</p>
-                <p class="metadata">ACL/IJCNLP 2021.</p>
-                <p class="publication-links"><a href="https://arxiv.org/pdf/2107.03242" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-
-            <article>
-                <h3>SCOPA: Soft Code-Switching and Pairwise Alignment for Zero-Shot Cross-lingual Transfer</h3>
-                <p><strong>Dohyeon Lee*</strong>, Jaeseong Lee*, Gyewon Lee, Byung-Gon Chun, and Seung-won Hwang.</p>
-                <p class="metadata">CIKM 2021, short paper.</p>
-                <p class="publication-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3459637.3482176" target="_blank" rel="noopener noreferrer">Paper</a></p>
-            </article>
-        </section>
-
-        <section id="service" aria-labelledby="service-heading">
-            <h2 id="service-heading">Academic Service</h2>
-            <article>
-                <h3>Area Chair</h3>
-                <p class="metadata">ACL Rolling Review (ARR), <time datetime="2026">2026</time></p>
-            </article>
-        </section>
-
-        <section id="awards" aria-labelledby="awards-heading">
-            <h2 id="awards-heading">Honors &amp; Awards</h2>
-            <article>
-                <h3>BK21+ Outstanding Research Fellowship</h3>
-                <p class="metadata"><time datetime="2023">2023</time>. Korean Government Scholarship Program.</p>
-            </article>
-            <article>
-                <h3>Computer Science Department Scholarship</h3>
-                <p class="metadata"><time datetime="2019">2019</time> - <time datetime="2021">2021</time>. Yonsei University, graduate school.</p>
-            </article>
-            <article>
-                <h3>Computer Science Department Scholarship</h3>
-                <p class="metadata"><time datetime="2017">2017</time>. Yonsei University, undergraduate.</p>
-            </article>
-        </section>
-    </main>
-
-    <footer>
-        <p>Copyright 2026 Dohyeon Lee.</p>
-    </footer>
+<article id="paper-scopa" class="paper" data-first="0" data-selected="0">
+ <div class="venue"><span>ACL-IJCNLP 2021</span></div>
+ <div class="citation"><h3><a href="https://aclanthology.org/2021.acl-long.476/" target="_blank" rel="noopener noreferrer">Robustifying Multi-hop QA through Pseudo-Evidentiality Training</a></h3><p class="authors">Kyungjae Lee, Seung-won Hwang, Sang-eun Han, and <strong>Dohyeon Lee</strong></p>
+ <div class="resources"><a href="https://aclanthology.org/2021.acl-long.476.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div></div>
+</article>
+</div>
+<p class="note">* Equal contribution.</p>
+</section>
+<section id="experience" aria-labelledby="exptitle"><div class="section-heading" id="education-experience"><h2 id="exptitle"><span id="education-experience-heading"><span id="experience-heading">Research Experience</span></span></h2></div>
+<dl>
+<div class="entry"><dt>2026 – Present</dt><dd><strong>KAIST</strong> · InnoCORE Postdoctoral Researcher<p>My research focuses on retriever selection and memory reuse in multi-step search.</p></dd></div>
+<div class="entry"><dt>2020</dt><dd><strong>NAVER Corp.</strong> · Research Intern, Question Answering<p>I studied how to combine sparse and dense retrieval for hybrid search.</p></dd></div>
+</dl></section>
+<section id="education" aria-labelledby="edutitle"><div class="section-heading" id="education-heading"><h2 id="edutitle">Education</h2></div>
+<dl>
+<div class="entry"><dt>2021 – 2026</dt><dd><strong>Seoul National University</strong> · Ph.D. in Computer Science and Engineering<p>Feedback-Driven Alignment Framework for Robust Retrieval Agents in Unseen Domains</p><p>Advisor · <a href="https://seungwonh.github.io/">Prof. Seung-won Hwang</a></p></dd></div>
+<div class="entry"><dt>2019 – 2021</dt><dd><strong>Yonsei University</strong> · M.S. in Computer Science<p>Orthogonal Disentanglement of Semantic and Symbolic Representation for Query-Document Matching</p><p>Advisor · <a href="https://seungwonh.github.io/">Prof. Seung-won Hwang</a></p></dd></div>
+<div class="entry"><dt>2015 – 2019</dt><dd><strong>Yonsei University</strong> · B.S. in Computer Science</dd></div>
+</dl></section>
+<section id="mentoring" aria-labelledby="mentortitle">
+<div class="section-heading"><h2 id="mentortitle">Research Mentoring</h2></div>
+<p class="small">Research Intern Mentor · LDI Lab, Seoul National University</p>
+<dl>
+<div class="entry"><dt>Jun 2026 – Present</dt><dd><strong>Multi-Step Information Retrieval</strong></dd></div>
+<div class="entry"><dt>2023</dt><dd><strong>Dense Retrieval</strong><p>Internship research · <a href="#paper-hil">HIL (NAACL 2024)</a></p><p>Subsequent collaboration · <a href="#paper-d3">D3 (EACL 2026, Industry Track)</a></p></dd></div>
+<div class="entry"><dt>2021</dt><dd><strong>Cross-Lingual Transfer</strong><p>Internship research · <a href="#paper-scopa">SCOPA (CIKM 2021)</a></p><p>Subsequent collaborations · <a href="#paper-sl2">Script, Language, and Labels (AAAI 2023)</a> and <a href="#paper-c2lir">C²LIR (ECIR 2023)</a></p></dd></div>
+</dl></section>
+<section id="teaching" aria-labelledby="teachingtitle"><div class="section-heading"><h2 id="teachingtitle">Teaching Experience</h2></div>
+<dl>
+<div class="entry"><dt>Spring 2024</dt><dd><strong>Introduction to AI</strong><p>Teaching Assistant · Seoul National University</p></dd></div>
+<div class="entry"><dt>Jun 2023</dt><dd><strong>Natural Language Processing Practicum</strong><p>Teaching Assistant · KDB–SNU AI Training Program</p></dd></div>
+<div class="entry"><dt>Fall 2021</dt><dd><strong>Artificial Intelligence</strong><p>Teaching Assistant · Seoul National University</p></dd></div>
+</dl></section>
+<section id="talks" aria-labelledby="talktitle"><div class="section-heading"><h2 id="talktitle">Selected Presentations</h2></div>
+<dl>
+<div class="entry"><dt>Oct 2026</dt><dd><strong>Using Memory to Reduce Overthinking and Improve Reasoning Efficiency</strong><p>Workshop on Integrated Reasoning Inspired by Human Cognition · Seoul, South Korea</p></dd></div>
+<div class="entry"><dt>Jul 2026</dt><dd><strong><a href="#paper-emr">Beyond Markovian Forgetfulness: Episodic Memory for Reasoning-Intensive Retrieval</a></strong><p>ACL 2026 · Oral presentation · San Diego, CA, USA</p></dd></div>
+<div class="entry"><dt>May 2025</dt><dd><strong><a href="#paper-trag">tRAG: Term-level Retrieval-Augmented Generation for Domain-Adaptive Retrieval</a></strong><p>NAACL 2025 · Oral presentation · Albuquerque, NM, USA</p></dd></div>
+<div class="entry"><dt>Jun 2024</dt><dd><strong>Domain Adaptation for Zero-Shot Retrieval</strong><p>SNU–NAVER AI Joint Research Workshop</p></dd></div>
+</dl></section>
+<section id="service" aria-labelledby="servicetitle"><div class="section-heading" id="service-heading"><h2 id="servicetitle">Academic Service</h2></div>
+<dl>
+<div class="entry"><dt>2026</dt><dd><strong>Area Chair</strong> · ACL Rolling Review</dd></div>
+<div class="entry"><dt>2024 – 2027</dt><dd><strong>Program Committee Member</strong> · AAAI Conference on Artificial Intelligence</dd></div>
+<div class="entry"><dt>2023 – 2026</dt><dd><strong>Reviewer</strong> · ACL Rolling Review</dd></div>
+</dl></section>
+<section id="awards" aria-labelledby="awardtitle"><div class="section-heading" id="awards-heading"><h2 id="awardtitle">Fellowships &amp; Scholarships</h2></div>
+<dl>
+<div class="entry"><dt>2023</dt><dd><strong>BK21 FOUR Outstanding Research Fellowship</strong> · Seoul National University</dd></div>
+<div class="entry"><dt>2019 – 2021</dt><dd><strong>Computer Science Department Scholarship</strong> · Graduate School, Yonsei University</dd></div>
+</dl></section>
+</main>
+<footer><div class="more-links"><a href="https://orcid.org/0000-0002-3729-305X">ORCID</a><a href="https://www.semanticscholar.org/author/Dohyeon-Lee/2135607329">Semantic Scholar</a><a href="https://www.linkedin.com/in/dohyeon-lee-013a15362">LinkedIn</a></div><a href="#top">Back to top ↑</a></footer>
+<script>
+// No JavaScript is required to read the full publication list.
+const controls=document.querySelector('.controls');
+const buttons=Array.from(controls.querySelectorAll('button'));
+const papers=Array.from(document.querySelectorAll('article.paper'));
+function setView(mode) {
+  for(const p of papers)p.hidden=mode!=='all'&&p.dataset[mode]!=='1';
+  for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.filter===mode));
+}
+function showTarget(id) {
+  const p=papers.find(a=>a.id===id);
+  if(!p)return;
+  if(p.hidden)setView('all');
+  p.scrollIntoView({block:'start'});
+}
+for(const b of buttons)b.addEventListener('click',()=>setView(b.dataset.filter));
+controls.hidden=false;
+setView('selected');
+for(const a of document.querySelectorAll('a[href^="#paper-"]'))a.addEventListener('click',()=>showTarget(a.hash.slice(1)));
+window.addEventListener('hashchange',()=>showTarget(location.hash.slice(1)));
+showTarget(location.hash.slice(1));
+</script>
 </body>
 </html>
